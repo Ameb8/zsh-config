@@ -65,6 +65,12 @@ alias dc='docker-compose'
 
 alias d='docker'
 
+alias dcl='docker-compose logs -f'
+
+dcpup() { # Run compose up with profile arg
+	docker-compose --profile $1 up
+}
+
 dstart() { # Start Docker dektop then close
 	open -a "Docker" # Open Docker desktop
 
